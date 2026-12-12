@@ -5,6 +5,12 @@ import './styles.css'
 
 const grupos = [
   {
+    nombre: 'BabyGym',
+    edad: '3–6 años',
+    horario: 'Martes y jueves · 17:00–18:00',
+    precio: '40€/mes',
+  },
+  {
     nombre: 'Competición pequeños',
     edad: '6–10 años',
     horario: 'Martes y jueves · 18:00–19:00',
